@@ -1,4 +1,4 @@
-FROM pulumi/pulumi-go:3.281.0@sha256:1520b42d0619fac09cb4c7924e7b8475619575dda344420232dabe6157deb982
+FROM pulumi/pulumi-go:3.283.0@sha256:a0e31f53e518beae9520b445c5180a3541ef220697d4167fd174182d1ab2bec6
 COPY victor /victor
 RUN pulumi login --local
 ENTRYPOINT [ "/victor" ]
